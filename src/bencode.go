@@ -1,4 +1,4 @@
-package main
+package torrent
 
 import (
 	"io"
@@ -7,10 +7,16 @@ import (
 )
 
 type bencodeInfo struct {
-	Pieces      string `bencode:"pieces"`
-	PieceLength int    `bencode:"piece length"`
-	Length      int    `bencode:"length"`
-	Name        string `bencode:"name"`
+	Pieces      string        `bencode:"pieces"`
+	PieceLength int           `bencode:"piece length"`
+	Length      int64         `bencode:"length"`
+	Name        string        `bencode:"name"`
+	Files       []bencodeFile `bencode:"files"`
+}
+
+type bencodeFile struct {
+	Length int64    `bencode:"length"`
+	Path   []string `bencode:"path"`
 }
 
 type bencodeTorrent struct {
