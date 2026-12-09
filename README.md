@@ -1,8 +1,12 @@
 # Gotorr
 
-Gotorr is an early-stage Go terminal app for searching torrent metadata across a small set of curated public catalogs. It presents results in a colorful, keyboard-driven interface with each result's source, rights basis, payload size, and `.torrent` URL.
+
+
+Gotorr is an Go terminal app for searching torrent metadata across a small set of curated public catalogs. It presents results in a colorful, keyboard-driven interface with each result's source, rights basis, payload size, and `.torrent` URL.
 
 This version is search-only. It fetches catalog listings and `.torrent` metadata so it can identify the content and its size, but it does not download the content described by a torrent or connect to peers.
+
+<img  height="800" alt="Screenshot 2026-12-09 155619" src="https://github.com/user-attachments/assets/b439be97-eb01-4d6e-9aec-7b59b92818d7" />
 
 ## Catalogs
 
